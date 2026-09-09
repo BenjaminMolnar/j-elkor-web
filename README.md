@@ -1,32 +1,75 @@
-# J-ELKOR-web
+# React + TypeScript + Vite
 
-Company website for J-ELKOR, s.r.o. — a family-owned electrical contracting business based in Rožňava, Slovakia (30+ years in business).
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## About
+Currently, two official plugins are available:
 
-A simple, single-page (scroll-down) presentational website. The primary goal is to get customers to call or email the company — no e-shop, no login, no CMS backend. Content is managed directly in code/git.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-The site also serves as a portfolio piece for the developer (dockerization, CI/CD).
+## React Compiler
 
-Detailed project context (client info, design source, open questions) is kept in [docs/project-context.md](docs/project-context.md) (Slovak).
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Site structure
+## Expanding the ESLint configuration
 
-- **Home** — a single scroll page: Navbar → Hero → Services grid (6 services) → About us → Gallery → Footer
-- **Service pages** (`/sluzby/:slug`) — a dedicated page for each of the 6 services (Electrical installations, Lightning protection, Security systems, Intercoms, Excavation works, Low-voltage connections)
+If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-## Tech stack
+```js
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
 
-| Layer | Choice |
-|---|---|
-| Frontend | React + Vite |
-| Routing | React Router |
-| Styling | Tailwind CSS |
-| Backend | none — static frontend |
-| Hosting | Cloudflare Pages (git-connected deploy) |
+      // Remove tseslint.configs.recommended and replace with this
+      tseslint.configs.recommendedTypeChecked,
+      // Alternatively, use this for stricter rules
+      tseslint.configs.strictTypeChecked,
+      // Optionally, add this for stylistic rules
+      tseslint.configs.stylisticTypeChecked,
 
-## Project status
+      // Other configs...
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
 
-Early stage, pre-implementation. The Figma design is complete for the Home page and the Electrical installations service page; the remaining 5 service pages are still awaiting design/copy.
+```
 
-Next step: scaffold the base project and routing (React + Vite + Tailwind).
+You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+
+```js
+// eslint.config.js
+import reactX from 'eslint-plugin-react-x'
+import reactDom from 'eslint-plugin-react-dom'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{ts,tsx}'],
+    extends: [
+      // Other configs...
+      // Enable lint rules for React
+      reactX.configs['recommended-typescript'],
+      // Enable lint rules for React DOM
+      reactDom.configs.recommended,
+    ],
+    languageOptions: {
+      parserOptions: {
+        project: ['./tsconfig.node.json', './tsconfig.app.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+      // other options...
+    },
+  },
+])
+
+```

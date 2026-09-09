@@ -46,11 +46,20 @@ Každá zo 6 služieb z gridu má **vlastnú podstránku** v rovnakom vizuálnom
 
 - **Scroll-spy navigácia** na hlavnej stránke — aktívna položka v navbare sa mení podľa viditeľnej sekcie pri scrollovaní (vizuál pripravený vo Figme cez zelený pásik).
 - **Plynulý scroll** na anchor odkazy (`scroll-behavior: smooth` alebo JS ekvivalent).
-- **CTA "Zavolajte nám"** → `tel:+421905467929`
-- **CTA "Napíšte nám"** → `mailto:jkorsinszki4@gmail.com`
-  - **Žiadny kontaktný formulár, žiadny backend, žiadna emailová služba.** Iba priame presmerovanie na klienta e-mailu/telefón.
+- **CTA "Zavolajte nám"** → otvorí **modálne okno v strede obrazovky**:
+  - pozadie stránky stmavne (overlay) a je needostupné/neklikateľné, kým sa modal nezatvorí
+  - v modale je telefónne číslo `+421 905 467 929` ako `tel:` odkaz — na mobile (iOS aj Android) to automaticky ponúkne natívne vytočenie čísla cez prehliadač
+  - doplnkovo tlačidlo **"Kopírovať číslo"** — spoľahlivý fallback pre desktop, kde `tel:` odkaz nemusí byť spojený so žiadnou appkou (kopíruje číslo do schránky)
+  - netreba JS detekciu mobil/desktop — správanie `tel:` odkazu sa prirodzene líši podľa zariadenia, kopírovacie tlačidlo pokrýva zvyšok
+- **CTA "Napíšte nám"** → otvorí **kontaktný formulár** s poľami:
+  - Meno
+  - Email
+  - Väčšie textové pole — Správa / popis požiadavky
+  - Odoslanie ide cez **Web3Forms** (serverless form-to-email služba, žiadny vlastný backend) na `jkorsinszki4@gmail.com`
 - Responzívne zobrazenie (mobil/tablet) — dizajn zatiaľ existuje len pre desktop, mobilná verzia sa musí odvodiť/dorobiť.
 - Bez CMS, bez databázy, bez autentifikácie, bez e-shopu.
+
+**Mimo webu (samostatná úloha, nesúvisí s kódom stránky):** nastavenie/založenie **Google Business Profile** pre firmu — odtiaľ pochádza tlačidlo "Zavolať" priamo vo výsledkoch Google vyhľadávania/Google Maps, nie je to súčasť frontend implementácie.
 
 ## 5. Tech stack
 
@@ -61,6 +70,7 @@ Každá zo 6 služieb z gridu má **vlastnú podstránku** v rovnakom vizuálnom
 | Routing | React Router (statické routy pre `/` a 6× `/sluzby/:slug`) |
 | Styling | **Tailwind CSS** — opakujúce sa komponenty (tlačidlá, karty služieb) naprieč 6 podstránkami, + design tokeny (`#8DC63F`, Montserrat) natvrdo v `tailwind.config.js`. Doplnené o pár CSS custom properties pre farby, aby boli na jednom mieste nezávisle od configu. |
 | Backend | **Žiadny** — čisto statický frontend |
+| Formulár → email | **Web3Forms** (form-to-email, žiadny vlastný backend/server) |
 | Obsah | Natvrdo v kóde (JSON/TS konštanty alebo MDX pre texty služieb), žiadny headless CMS |
 
 ## 6. Infraštruktúra a nasadenie
@@ -74,20 +84,20 @@ Každá zo 6 služieb z gridu má **vlastnú podstránku** v rovnakom vizuálnom
 
 ## 7. Čo NIE je súčasťou projektu (explicitne mimo scope)
 
-- Kontaktný formulár s odosielaním dát / emailová služba (Resend, Formspree a pod.)
-- Backend API, databáza
+- Backend API, databáza (vlastné, mimo Web3Forms ako externej služby)
 - CMS alebo admin rozhranie pre klienta na úpravu obsahu
 - Viacjazyčnosť (predpoklad: len slovenčina)
 - Docker ako produkčný hosting
 
 ## 8. Otvorené otázky / TODO
 
-- [ ] **"Napíšte nám" — mailto odkaz, alebo skutočný formulár?** Zatiaľ rozhodnuté ako mailto (viď sekcia 4), ale zvažuje sa aj formulár s odoslaním na email majiteľa **bez vlastného backendu** — cez serverless form službu (napr. Formspree, Web3Forms) alebo Cloudflare Pages Functions + emailová API (Resend/MailChannels). Toto je stále externá závislosť/služba navyše, nie "vlastný" backend — rozhodne sa neskôr.
 - [ ] Dizajn a texty pre 5 zostávajúcich podstránok služieb (Bleskozvody, Zabezpečovacie systémy, Vrátniky, Výkopové práce, NN prípojky)
 - [ ] Mobilná verzia dizajnu (zatiaľ len desktop vo Figme)
 - [ ] Finálne fotky do galérie a hero sekcií (vo Figme zatiaľ placeholder/reálne fotky klienta — overiť použiteľnosť/práva)
 - [ ] Názov domény
 - [ ] Favicon / metadáta pre SEO (title, description, OG obrázok) — nespomenuté v dizajne, doplniť
+- [ ] Založenie/nastavenie Google Business Profile firmy (mimo web projektu, ale súvisiaca úloha — odtiaľ ide tlačidlo "Zavolať" v Google vyhľadávaní/Mapách)
+- [ ] Web3Forms — vytvoriť účet, získať access key, naviazať na formulár
 
 ## 9. Referenčné dizajnové hodnoty (z doterajšej práce vo Figme)
 
