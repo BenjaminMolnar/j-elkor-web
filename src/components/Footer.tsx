@@ -1,5 +1,80 @@
-function Footer(){
-    return <div> Footer </div>
+import { navLinks } from '../data/navLinks'
+import AnchorLink from './AnchorLink'
+import CallButton from './CallButton'
+
+function Footer() {
+  return (
+    <footer
+      id="kontakt"
+      className="scroll-mt-24 bg-footer px-8 py-12 text-white md:px-16"
+    >
+      <div className="grid grid-cols-1 items-center justify-items-center gap-10 md:grid-cols-[1fr_auto_1fr] md:justify-items-stretch">
+        <img
+          src="/logo.png"
+          alt="J-ELKOR"
+          className="h-24 w-auto shrink-0 justify-self-center brightness-0 invert md:justify-self-start"
+        />
+
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
+          <div>
+            <h3 className="font-sans text-sm font-bold uppercase tracking-wide">
+              Menu
+            </h3>
+            <ul className="mt-3 space-y-1 text-sm text-white/80">
+              {navLinks.map(({ id, label }) => (
+                <li key={id}>
+                  <AnchorLink id={id}>{label}</AnchorLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-sans text-sm font-bold uppercase tracking-wide">
+              Kontakt
+            </h3>
+            <ul className="mt-3 space-y-1 text-sm text-white/80">
+              <li>Jaroslav Korsinszki</li>
+              <li>
+                <a href="tel:+421905467929">+421 905 467 929</a>
+              </li>
+              <li>
+                <a href="mailto:jkorsinszki4@gmail.com">
+                  jkorsinszki4@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-sans text-sm font-bold uppercase tracking-wide">
+              Adresa
+            </h3>
+            <p className="mt-3 text-sm text-white/80">
+              J. A. Komenského 2088/26
+              <br />
+              048 01 Rožňava
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-sans text-sm font-bold uppercase tracking-wide">
+              Info
+            </h3>
+            <ul className="mt-3 space-y-1 text-sm text-white/80">
+              <li>IČO: 31668402</li>
+              <li>DIČ: 2020500592</li>
+              <li>IČ DPH: SK2020500592</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="shrink-0 justify-self-center md:justify-self-end">
+          <CallButton />
+        </div>
+      </div>
+    </footer>
+  )
 }
 
 export default Footer

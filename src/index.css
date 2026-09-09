@@ -1,6 +1,13 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
 @theme {
   --color-brand: #8dc63f;
+  --color-primary: #679e1f;
+  --color-footer: #466a15;
+  --color-section-alt: #edf8dd;
   --font-sans: "Montserrat", sans-serif;
 }

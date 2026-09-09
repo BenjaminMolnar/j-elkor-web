@@ -1,12 +1,49 @@
-import { useParams } from "react-router-dom"
-import { services } from "../data/services"
+import { useParams } from 'react-router-dom'
+import PhotoGallery from '../components/PhotoGallery'
+import SectionBadge from '../components/SectionBadge'
+import ServiceBenefits from '../components/ServiceBenefits'
+import ServiceHero from '../components/ServiceHero'
+import { services } from '../data/services'
 
-function ServicePage(){
-    const { slug } = useParams()
-    const service = services.find((s) => s.slug === slug)
+function ServicePage() {
+  const { slug } = useParams()
+  const service = services.find((s) => s.slug === slug)
 
-    return <div> Service Page: {service?.name ?? 'neznáma služba'} </div>
+  if (!service) {
+    return (
+      <div className="px-8 py-24 text-center text-gray-600">
+        Služba sa nenašla.
+      </div>
+    )
+  }
+
+  if (!service.detail) {
+    return (
+      <div className="px-8 py-24 text-center">
+        <h1 className="font-sans text-3xl font-bold text-gray-900">
+          {service.name}
+        </h1>
+        <p className="mt-4 text-gray-600">Obsah tejto stránky pripravujeme.</p>
+      </div>
+    )
+  }
+
+  const { detail } = service
+
+  return (
+    <>
+      <ServiceHero title={detail.heroTitle} subtitle={detail.heroSubtitle} />
+      <section className="bg-section-alt pb-16">
+        <SectionBadge>Naše služby</SectionBadge>
+        <div className="mt-16">
+          <ServiceBenefits benefits={detail.benefits} />
+        </div>
+      </section>
+      <section className="bg-white pb-16">
+        <PhotoGallery title={detail.galleryTitle} />
+      </section>
+    </>
+  )
 }
 
 export default ServicePage
-

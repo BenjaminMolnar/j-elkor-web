@@ -103,4 +103,7 @@ Každá zo 6 služieb z gridu má **vlastnú podstránku** v rovnakom vizuálnom
 
 - **Font:** Montserrat
 - **Brand farba (zelená):** `#8DC63F` (odvodená od farby firemného vozidla) — kontrast textu na nej overený, spĺňa **AAA**
+- **Tlačidlá a section badge (zelená):** `#679E1F` — tmavší odtieň než brand farba, používa sa na CTA tlačidlá (Zavolajte nám / Napíšte nám / Kontaktujte nás) a na "štítok" nadpisov sekcií (Ponúkame vám, Galéria služieb)
+- **Pozadie päty (footer):** `#466A15`
+- **Striedavé pozadie sekcií:** `#EDF8DD` — svetlá zelená, aplikovaná na každú druhú sekciu Home stránky (Ponúkame vám, Galéria služieb), aby sa sekcie od seba jemne vizuálne odlíšili; ostatné sekcie (Hero, Niečo o nás) majú biele pozadie
 - **Navbar:** fixná výška položiek 59px, aktívny stav = zelený pásik pod textom (absolute position, mimo Auto Layout toku)
