@@ -1,5 +1,5 @@
-import Button from '../components/Button'
 import SectionBadge from '../components/SectionBadge'
+import ContactButton from '../components/ContactButton'
 
 function AboutUs() {
   return (
@@ -23,13 +23,7 @@ function AboutUs() {
             A aj B, takže zvládneme aj náročnejšie a rozsiahlejšie zákazky.
           </p>
           <div className="mt-6">
-            <Button
-              href="#kontakt"
-              variant="primary"
-              className="block w-full text-center"
-            >
-              Kontaktujte nás
-            </Button>
+            <ContactButton variant="primary" className="block w-full text-center" />
           </div>
         </div>
       </div>

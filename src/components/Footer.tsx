@@ -1,6 +1,7 @@
 import { navLinks } from '../data/navLinks'
 import AnchorLink from './AnchorLink'
 import CallButton from './CallButton'
+import EmailButton from './EmailButton'
 
 function Footer() {
   return (
@@ -69,8 +70,9 @@ function Footer() {
           </div>
         </div>
 
-        <div className="shrink-0 justify-self-center md:justify-self-end">
+        <div className="flex shrink-0 flex-col gap-3 justify-self-center md:justify-self-end">
           <CallButton />
+          <EmailButton/>
         </div>
       </div>
     </footer>

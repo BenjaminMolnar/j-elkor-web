@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Osobné študijné poznámky, nezverejňovať
+docs/ucebnica.md
