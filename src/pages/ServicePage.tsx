@@ -2,7 +2,9 @@ import { useParams } from 'react-router-dom'
 import PhotoGallery from '../components/PhotoGallery'
 import SectionBadge from '../components/SectionBadge'
 import ServiceBenefits from '../components/ServiceBenefits'
+import ServiceFeatures from '../components/ServiceFeatures'
 import ServiceHero from '../components/ServiceHero'
+import ServiceSteps from '../components/ServiceSteps'
 import { services } from '../data/services'
 
 function ServicePage() {
@@ -29,16 +31,42 @@ function ServicePage() {
   }
 
   const { detail } = service
+  const hasBody = detail.benefits ?? detail.steps ?? detail.featureCards
 
   return (
     <>
       <ServiceHero title={detail.heroTitle} subtitle={detail.heroSubtitle} />
-      <section className="bg-section-alt pb-16">
-        <SectionBadge>Naše služby</SectionBadge>
-        <div className="mt-16">
-          <ServiceBenefits benefits={detail.benefits} />
-        </div>
-      </section>
+
+      {detail.benefits && (
+        <section className="bg-section-alt pb-16">
+          <SectionBadge>Naše služby</SectionBadge>
+          <div className="mt-16">
+            <ServiceBenefits benefits={detail.benefits} />
+          </div>
+        </section>
+      )}
+
+      {detail.steps && (
+        <section className="bg-section-alt py-16">
+          <ServiceSteps steps={detail.steps} />
+        </section>
+      )}
+
+      {detail.featureCards && (
+        <section className="bg-section-alt py-16">
+          <ServiceFeatures
+            intro={detail.featureIntro ?? []}
+            cards={detail.featureCards}
+          />
+        </section>
+      )}
+
+      {!hasBody && (
+        <section className="bg-section-alt py-16 text-center text-gray-700">
+          Obsah tejto sekcie pripravujeme.
+        </section>
+      )}
+
       <section className="bg-white pb-16">
         <PhotoGallery title={detail.galleryTitle} />
       </section>

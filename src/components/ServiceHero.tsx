@@ -1,5 +1,4 @@
-import CallButton from './CallButton'
-import EmailButton from './EmailButton'
+import ContactButton from './ContactButton'
 
 interface ServiceHeroProps {
   title: string
@@ -14,9 +13,8 @@ function ServiceHero({ title, subtitle }: ServiceHeroProps) {
           {title}
         </h1>
         <p className="mt-6 text-gray-600">{subtitle}</p>
-        <div className="mt-8 flex flex-wrap gap-4">
-          <CallButton />
-          <EmailButton />
+        <div className="mt-8">
+          <ContactButton variant="primary" />
         </div>
       </div>
 
