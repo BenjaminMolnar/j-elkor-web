@@ -11,6 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
 
 # Editor directories and files
 .vscode/*
@@ -23,7 +24,10 @@ dist-ssr
 *.sln
 *.sw?
 
+
 # Osobné študijné poznámky, nezverejňovať
 docs/ucebnica.md
 docs/aktualny-stav.md
 docs/design_structure_sluzby.md
+docs/mobile_desing.md
+

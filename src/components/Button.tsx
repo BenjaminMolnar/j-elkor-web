@@ -18,10 +18,10 @@ function Button({
   const variantStyles =
     variant === 'primary'
       ? 'bg-primary text-white hover:bg-primary/90'
-      : 'border-2 border-primary bg-white text-primary hover:bg-primary/10'
+      : 'border-2 border-primary bg-white text-primary'
 
   const fullClassName =
-    `rounded-full px-6 py-3 font-sans font-semibold transition-colors ${variantStyles} ${className}`.trim()
+    `rounded-full px-6 py-3 font-sans font-semibold transition hover:scale-105 ${variantStyles} ${className}`.trim()
 
   if (action.href) {
     return (

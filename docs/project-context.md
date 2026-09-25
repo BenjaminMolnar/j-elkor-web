@@ -6,7 +6,7 @@
 - **IČO:** 31668402 · **DIČ:** 2020500592 · **IČ DPH:** SK2020500592
 - **Vznik:** 10. 3. 1993 (30+ rokov tradície)
 - **Sídlo:** J. A. Komenského 2088/26, 048 01 Rožňava
-- **Kontakt (podľa dizajnu):** Jaroslav Korsinszki, +421 905 467 929, jkorsinszki4@gmail.com
+- **Kontakt (podľa dizajnu):** Jaroslav Korsinszki, +421 905 467 929, korsinszky.elkor@gmail.com
 - **Obor:** elektroinštalácie (aj bez obmedzenia napätia, kategórie A aj B vrátane výbušného prostredia), bleskozvody, zabezpečovacie systémy a kamery (Paradox, Hikvision), zemné/výkopové práce (vlastný minibager), audio/video vrátniky, NN prípojky
 
 ## 2. Cieľ projektu
@@ -55,7 +55,7 @@ Každá zo 6 služieb z gridu má **vlastnú podstránku** v rovnakom vizuálnom
   - Meno
   - Email
   - Väčšie textové pole — Správa / popis požiadavky
-  - Odoslanie ide cez **Web3Forms** (serverless form-to-email služba, žiadny vlastný backend) na `jkorsinszki4@gmail.com`
+  - Odoslanie ide cez **Web3Forms** (serverless form-to-email služba, žiadny vlastný backend) na `korsinszky.elkor@gmail.com`
 - Responzívne zobrazenie (mobil/tablet) — dizajn zatiaľ existuje len pre desktop, mobilná verzia sa musí odvodiť/dorobiť.
 - Bez CMS, bez databázy, bez autentifikácie, bez e-shopu.
 

@@ -1,4 +1,5 @@
 import { useParams } from 'react-router-dom'
+import NnConnectionAnimation from '../components/NnConnectionAnimation'
 import PhotoGallery from '../components/PhotoGallery'
 import SectionBadge from '../components/SectionBadge'
 import ServiceBenefits from '../components/ServiceBenefits'
@@ -35,7 +36,11 @@ function ServicePage() {
 
   return (
     <>
-      <ServiceHero title={detail.heroTitle} subtitle={detail.heroSubtitle} />
+      <ServiceHero
+        title={detail.heroTitle}
+        subtitle={detail.heroSubtitle}
+        coverImage={detail.coverImage}
+      />
 
       {detail.benefits && (
         <section className="bg-section-alt pb-16">
@@ -48,6 +53,7 @@ function ServicePage() {
 
       {detail.steps && (
         <section className="bg-section-alt py-16">
+          {service.slug === 'nn-pripojky' && <NnConnectionAnimation />}
           <ServiceSteps steps={detail.steps} />
         </section>
       )}
@@ -67,9 +73,14 @@ function ServicePage() {
         </section>
       )}
 
-      <section className="bg-white pb-16">
-        <PhotoGallery title={detail.galleryTitle} />
-      </section>
+      {detail.galleryImages && (
+        <section className="bg-white pb-16">
+          <PhotoGallery
+            title={detail.galleryTitle}
+            images={detail.galleryImages}
+          />
+        </section>
+      )}
     </>
   )
 }

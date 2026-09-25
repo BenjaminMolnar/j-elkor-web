@@ -22,7 +22,9 @@ export interface ServiceDetail {
   steps?: ServiceStep[]
   featureIntro?: string[]
   featureCards?: ServiceFeatureCard[]
+  coverImage?: string
   galleryTitle: string
+  galleryImages?: string[]
 }
 
 export interface Service {
@@ -79,7 +81,19 @@ export const services: Service[] = [
           ],
         },
       ],
+      coverImage: '/ponuky/elektroinstalacie/cover.jpg',
       galleryTitle: 'Galéria elektroinštalácií',
+      galleryImages: [
+        '/ponuky/elektroinstalacie/cover.jpg',
+        '/ponuky/elektroinstalacie/1000019672.jpg',
+        '/ponuky/elektroinstalacie/1000019673.jpg',
+        '/ponuky/elektroinstalacie/1000019677.jpg',
+        '/ponuky/elektroinstalacie/1000019680.jpg',
+        '/ponuky/elektroinstalacie/1000019681.jpg',
+        '/ponuky/elektroinstalacie/1000019682.jpg',
+        '/ponuky/elektroinstalacie/1000019683.jpg',
+        '/ponuky/elektroinstalacie/1000019684.jpg',
+      ],
     },
   },
   {
@@ -115,7 +129,12 @@ export const services: Service[] = [
             'Funkčnosť a bezpečnosť celého systému overí externá revízna firma, ktorá vystaví revíznu správu potvrdzujúcu súlad s predpismi.',
         },
       ],
+      coverImage: '/ponuky/bleskozvody/cover.jpg',
       galleryTitle: 'Galéria bleskozvodov',
+      galleryImages: [
+        '/ponuky/bleskozvody/cover.jpg',
+        '/ponuky/bleskozvody/1000019678.jpg',
+      ],
     },
   },
   {
@@ -147,12 +166,17 @@ export const services: Service[] = [
             'Kamerové systémy realizujeme na značke Hikvision — svetovej jednotke vo video-dohliadacích technológiách.',
           bullets: [
             'AI detekcia osôb a vozidiel',
-            'Kvalitné farebné nočné videnie',
+            'Kvalitné farebné nočné videnie (technológia ColorVu)',
             'Vzdialený prístup cez mobilnú aplikáciu',
             'Škálovateľné riešenia pre menšie aj väčšie objekty',
+            'Odolné vyhotovenie s krytím IP66/67 — spoľahlivá prevádzka vonku za každého počasia',
           ],
         },
       ],
+      coverImage: '/ponuky/zabezpecovacie_systemy/cover.png',
+      // Galéria zatiaľ zámerne bez galleryImages — len cover fotka (v Ponuke
+      // aj v hero). Keď pribudnú fotky realizácií, doplniť galleryImages a
+      // sekcia galérie sa na stránke automaticky znova zobrazí.
       galleryTitle: 'Galéria zabezpečovacích systémov',
     },
   },
@@ -186,6 +210,10 @@ export const services: Service[] = [
           ],
         },
       ],
+      coverImage: '/ponuky/vratniky/cover.png',
+      // Galéria zatiaľ zámerne bez galleryImages — len cover fotka (v Ponuke
+      // aj v hero). Keď pribudnú fotky realizácií, doplniť galleryImages a
+      // sekcia galérie sa na stránke automaticky znova zobrazí.
       galleryTitle: 'Galéria vrátnikov',
     },
   },
@@ -193,55 +221,99 @@ export const services: Service[] = [
     slug: 'vykopove-prace',
     name: 'Výkopové práce',
     detail: {
-      // Placeholder text — dizajn a reálny obsah ešte nie sú hotové, doplní sa neskôr.
       heroTitle: 'Výkopové a zemné práce',
       heroSubtitle:
-        'Rýchlo, čisto a bez zbytočných starostí — vlastnou mechanizáciou',
+        'Minibager, preprava aj hydraulická ruka — vlastnou mechanizáciou',
       benefits: [
         {
-          title: 'Výkop pre elektrické rozvody',
+          title: 'Minibager',
           bullets: [
-            'Vykonávame výkopové práce pre uloženie NN prípojok a rozvodov priamo na mieste, vlastným minibagrom.',
+            'Kopeme lopatami v šírke 20, 40 alebo 60 cm — podľa toho, aký výkop práve potrebujete',
+            'Pozemok vieme šikovne vyrovnať aj svahovou lyžicou',
+            'Bager má šírku len 140 cm (po stiahnutí dokonca 100 cm), takže sa spoľahlivo zmestí aj do úzkych priestorov, kam sa bežná technika nedostane',
           ],
         },
         {
-          title: 'Uzemnenie a bleskozvody',
+          title: 'Preprava materiálu',
           bullets: [
-            'Zrealizujeme výkop a uloženie zemniacej sústavy pre bleskozvody a uzemnenia bez čakania na externú techniku.',
+            'Prevezieme sypké aj iné materiály a bremená s nosnosťou od 1 do 2 ton',
+            'Malé auto s korbou 2 × 2 m a vyklápaním dozadu (nosnosť 1 t) je ideálne do úzkych priestorov',
+            'Veľké auto s korbou 3 × 2 m a vyklápaním na tri strany (nosnosť 2 t) zvládne aj väčšie objemy',
+            'Radi pomôžeme aj pri sťahovaní',
           ],
         },
         {
-          title: 'Výkopy pre inžinierske siete',
+          title: 'Hydraulická ruka',
           bullets: [
-            'Podľa dohody realizujeme aj výkopové práce pre vodovodné či iné prípojky mimo elektro.',
-          ],
-        },
-        {
-          title: 'Terénne úpravy',
-          bullets: [
-            'Po dokončení prác zabezpečíme spätné zásypanie a základnú úpravu terénu.',
-          ],
-        },
-        {
-          title: 'Vlastná mechanizácia',
-          bullets: [
-            'Vďaka vlastnému minibagru vieme zákazky realizovať rýchlo a bez čakania na externých dodávateľov.',
+            'Poslúži na prenášanie bremien, ale aj ako pomocná ruka pri prácach na streche',
+            'Naložíme aj vyložíme materiál priamo na strechu',
+            'Nakrátko, cca 2 m vedľa auta, zvládne bremeno až 800 – 900 kg',
+            'Pri najdlhšom výsuve 8,2 m unesie do 200 kg',
           ],
         },
       ],
+      coverImage: '/ponuky/vykopove_prace/cover.jpg',
       galleryTitle: 'Galéria výkopových prác',
+      galleryImages: [
+        '/ponuky/vykopove_prace/cover.jpg',
+        '/ponuky/vykopove_prace/1000019686.jpg',
+        '/ponuky/vykopove_prace/20260422_124244.jpg',
+        '/ponuky/vykopove_prace/20260701_131014.jpg',
+        '/ponuky/vykopove_prace/20260701_131022.jpg',
+        '/ponuky/vykopove_prace/20260702_160830.jpg',
+        '/ponuky/vykopove_prace/20260702_161730%20(1).jpg',
+        '/ponuky/vykopove_prace/20260702_161730.jpg',
+        '/ponuky/vykopove_prace/20260702_161741.jpg',
+        '/ponuky/vykopove_prace/20260703_165138.jpg',
+        '/ponuky/vykopove_prace/20260703_165623.jpg',
+        '/ponuky/vykopove_prace/20260703_170003.jpg',
+        '/ponuky/vykopove_prace/20260703_170101.jpg',
+        '/ponuky/vykopove_prace/20260711_121459.jpg',
+      ],
     },
   },
   {
     slug: 'nn-pripojky',
     name: 'NN prípojky',
     detail: {
-      // Nadpis/podnadpis sú z dizajnu hotové, telo (kroky) ešte nie je v dizajne
-      // naplnené reálnym obsahom (vo Figme je tam zatiaľ kópia textu Bleskozvodov) —
-      // preto steps zatiaľ zámerne chýba, ServicePage zobrazí placeholder.
       heroTitle: 'NN prípojky',
       heroSubtitle: 'Pripojenie k sieti bez zbytočných starostí',
+      // Obsah krokov vychádza z prílohy VSD "Spôsob pripojenia odberného
+      // elektrického zariadenia (OEZ)" (public/general/SposobPripojeniaOEZ.pdf).
+      steps: [
+        {
+          title: 'Určenie bodu pripojenia',
+          description:
+            'Spoločne s distribučnou spoločnosťou určíme majetkové rozhranie a bod pripojenia OEZ — miesto, kde sa stretáva sieť distribútora s vaším odberným elektrickým zariadením, zvyčajne s hlavným ističom (SP) do 100 A.',
+        },
+        {
+          title: 'Výber spôsobu vedenia',
+          description:
+            'Podľa konkrétnej situácie navrhneme najvhodnejší spôsob pripojenia — podzemným káblom (napr. popod cestu priamo k domu), vzdušným vedením na podpernom bode pri dome, alebo vzdušnou prípojkou uchytenou priamo na konzolu či strešník fasády.',
+        },
+        {
+          title: 'Uloženie prípojky',
+          description:
+            'Zrealizujeme samotné pripojenie podľa zvoleného spôsobu — výkop a uloženie podzemného kábla, alebo natiahnutie a bezpečné uchytenie vzdušného vedenia.',
+        },
+        {
+          title: 'Osadenie elektromerového rozvádzača',
+          description:
+            'Nainštalujeme a zapojíme elektromerový rozvádzač (ER) — miesto, kde sa prípojka napája na vašu vnútornú inštaláciu.',
+        },
+        {
+          title: 'Odovzdanie a revízia',
+          description:
+            'Pripojenie odovzdáme spolu s potrebnou dokumentáciou, pripravené na osadenie elektromera zo strany distribútora.',
+        },
+      ],
+      coverImage: '/ponuky/nn_pripojky/cover.jpg',
       galleryTitle: 'Galéria NN prípojok',
+      galleryImages: [
+        '/ponuky/nn_pripojky/cover.jpg',
+        '/ponuky/nn_pripojky/1000019688.jpg',
+        '/ponuky/nn_pripojky/1000019689.jpg',
+      ],
     },
   },
 ]

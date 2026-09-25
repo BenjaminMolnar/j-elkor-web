@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import type { ServiceBenefit } from '../data/services'
 
 interface ServiceBenefitsProps {
@@ -6,7 +7,10 @@ interface ServiceBenefitsProps {
 
 function ServiceBenefits({ benefits }: ServiceBenefitsProps) {
   return (
-    <div className="grid gap-10 px-8 sm:grid-cols-2 md:grid-cols-5 md:px-16">
+    <div
+      className="mx-auto grid max-w-[100rem] grid-cols-1 gap-x-10 gap-y-10 px-8 md:grid-cols-[repeat(var(--benefit-cols),minmax(0,1fr))] md:px-16"
+      style={{ '--benefit-cols': benefits.length } as CSSProperties}
+    >
       {benefits.map((benefit) => (
         <div key={benefit.title}>
           <h3 className="font-sans text-sm font-bold uppercase text-gray-900">

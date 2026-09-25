@@ -2,6 +2,11 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
 }
 
 @theme {
@@ -10,4 +15,30 @@ html {
   --color-footer: #466a15;
   --color-section-alt: #edf8dd;
   --font-sans: "Montserrat", sans-serif;
+}
+
+/* Animácia "toku prúdu" pre NN prípojky — statický čierny drôt s plynulo
+   sa pohybujúcim zeleným čiarkovaním, ktoré nepretržite tečie zľava doprava. */
+.nn-wire {
+  stroke: black;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.nn-flow {
+  stroke: var(--color-primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 10 14;
+  animation: nn-flow-move 1.6s linear infinite;
+}
+
+.nn-flow-b {
+  animation-delay: 0.5s;
+}
+
+@keyframes nn-flow-move {
+  to {
+    stroke-dashoffset: -48;
+  }
 }

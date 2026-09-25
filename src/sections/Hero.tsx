@@ -9,7 +9,7 @@ function Hero() {
     >
       <div className="flex flex-col items-center gap-12 md:flex-row md:justify-between">
         <div className="max-w-xl">
-          <h1 className="font-sans text-4xl font-bold text-gray-900 md:text-5xl">
+          <h1 className="wrap-break-word font-sans text-3xl font-bold text-gray-900 sm:text-4xl md:text-5xl">
             30 rokov skúseností, na ktoré sa môžete spoľahnúť
           </h1>
           <p className="mt-6 text-gray-600">
@@ -17,17 +17,18 @@ function Hero() {
             výkopové práce — komplexné riešenia na kľúč, s osobným prístupom
             ku každému klientovi.
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
+
+          <img
+            src="/general/jaroba.png"
+            alt="Jaroslav Korsinszki"
+            className="mx-auto mt-8 h-48 w-48 shrink-0 rounded-full object-cover sm:h-64 sm:w-64 md:hidden"
+          />
+
+          <div className="mt-8 flex flex-wrap justify-center gap-4 md:justify-start">
             <CallButton />
             <EmailButton />
           </div>
         </div>
-
-        <img
-          src="/jaroba.png"
-          alt="Jaroslav Korsinszki"
-          className="h-80 w-80 shrink-0 rounded-full object-cover md:hidden"
-        />
       </div>
 
       <div
@@ -35,7 +36,7 @@ function Hero() {
         aria-label="Jaroslav Korsinszki"
         className="pointer-events-none absolute -right-30 -top-38 hidden h-200 w-195 rounded-full bg-gray-200 md:block"
         style={{
-          backgroundImage: "url('/laurka.jpg')",
+          backgroundImage: "url('/general/laurka.jpg')",
           backgroundSize: '130%',
           backgroundPosition: '130% 80%',
         }}

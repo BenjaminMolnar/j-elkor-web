@@ -11,9 +11,9 @@ function Footer() {
     >
       <div className="grid grid-cols-1 items-center justify-items-center gap-10 md:grid-cols-[1fr_auto_1fr] md:justify-items-stretch">
         <img
-          src="/logo.png"
+          src="/general/logo-white.svg"
           alt="J-ELKOR"
-          className="h-24 w-auto shrink-0 justify-self-center brightness-0 invert md:justify-self-start"
+          className="h-24 w-auto shrink-0 justify-self-center md:justify-self-start"
         />
 
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
@@ -39,9 +39,13 @@ function Footer() {
               <li>
                 <a href="tel:+421905467929">+421 905 467 929</a>
               </li>
+              <li className="pt-2">Ján Korsinszky</li>
               <li>
-                <a href="mailto:jkorsinszki4@gmail.com">
-                  jkorsinszki4@gmail.com
+                <a href="tel:+421907991033">+421 907 991 033</a>
+              </li>
+              <li className="pt-2">
+                <a href="mailto:korsinszky.elkor@gmail.com" className="break-all">
+                  korsinszky.elkor@gmail.com
                 </a>
               </li>
             </ul>

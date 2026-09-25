@@ -9,7 +9,7 @@ function ServiceSteps({ steps }: ServiceStepsProps) {
     <div className="relative mx-auto max-w-4xl px-8 md:px-16">
       <div className="absolute bottom-0 left-9 top-0 hidden w-0.5 bg-primary/40 md:block" />
 
-      <div className="relative z-10 flex flex-col gap-6">
+      <div className="relative z-10 flex flex-col gap-3">
         {steps.map((step, index) => (
           <div
             key={step.title}
