@@ -9,7 +9,13 @@ function Navbar() {
   const isHome = location.pathname === '/'
   const [scrollActiveId, setScrollActiveId] = useState('hero')
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false)
   const activeId = isHome ? scrollActiveId : 'ponuka'
+
+  const closeMobileMenu = () => {
+    setMobileOpen(false)
+    setMobileServicesOpen(false)
+  }
 
   useEffect(() => {
     if (!isHome) return
@@ -50,7 +56,7 @@ function Navbar() {
         <Link
           to="/"
           onClick={() => {
-            setMobileOpen(false)
+            closeMobileMenu()
             if (isHome) window.scrollTo({ top: 0, behavior: 'smooth' })
           }}
         >
@@ -91,7 +97,10 @@ function Navbar() {
         {/* Mobilný hamburger */}
         <button
           type="button"
-          onClick={() => setMobileOpen((open) => !open)}
+          onClick={() => {
+            setMobileOpen((open) => !open)
+            setMobileServicesOpen(false)
+          }}
           aria-label={mobileOpen ? 'Zavrieť menu' : 'Otvoriť menu'}
           aria-expanded={mobileOpen}
           className="flex h-10 w-10 items-center justify-center md:hidden"
@@ -111,17 +120,48 @@ function Navbar() {
       {/* Mobilné vysúvacie menu */}
       {mobileOpen && (
         <ul className="border-t border-gray-100 font-sans text-sm font-medium md:hidden">
-          {navLinks.map(({ id, label }) => (
-            <li
-              key={id}
-              className="border-b border-gray-100"
-              onClick={() => setMobileOpen(false)}
-            >
-              <AnchorLink id={id} className="block px-4 py-3">
-                {label}
-              </AnchorLink>
-            </li>
-          ))}
+          {navLinks.map(({ id, label }) =>
+            id === 'ponuka' ? (
+              <li key={id} className="border-b border-gray-100">
+                {mobileServicesOpen ? (
+                  <>
+                    <div onClick={closeMobileMenu}>
+                      <AnchorLink id={id} className="block px-4 py-3">
+                        {label}
+                      </AnchorLink>
+                    </div>
+                    <ul className="bg-section-alt pb-2">
+                      {services.map((service) => (
+                        <li key={service.slug} onClick={closeMobileMenu}>
+                          <Link
+                            to={`/sluzby/${service.slug}`}
+                            className="block px-8 py-2 text-gray-700"
+                          >
+                            {service.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setMobileServicesOpen(true)}
+                    className="flex w-full items-center justify-between px-4 py-3 text-left"
+                  >
+                    {label}
+                    <span aria-hidden="true">▾</span>
+                  </button>
+                )}
+              </li>
+            ) : (
+              <li key={id} className="border-b border-gray-100" onClick={closeMobileMenu}>
+                <AnchorLink id={id} className="block px-4 py-3">
+                  {label}
+                </AnchorLink>
+              </li>
+            ),
+          )}
         </ul>
       )}
     </nav>

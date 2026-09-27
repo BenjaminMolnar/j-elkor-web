@@ -278,33 +278,31 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'NN prípojky',
       heroSubtitle: 'Pripojenie k sieti bez zbytočných starostí',
-      // Obsah krokov vychádza z prílohy VSD "Spôsob pripojenia odberného
-      // elektrického zariadenia (OEZ)" (public/general/SposobPripojeniaOEZ.pdf).
       steps: [
         {
-          title: 'Určenie bodu pripojenia',
+          title: 'Obhliadka a konzultácia',
           description:
-            'Spoločne s distribučnou spoločnosťou určíme majetkové rozhranie a bod pripojenia OEZ — miesto, kde sa stretáva sieť distribútora s vaším odberným elektrickým zariadením, zvyčajne s hlavným ističom (SP) do 100 A.',
+            'Posúdime miesto pripojenia priamo na mieste a navrhneme optimálny spôsob napojenia na verejnú sieť podľa konkrétnych podmienok pozemku.',
         },
         {
-          title: 'Výber spôsobu vedenia',
+          title: 'Žiadosť a stanovisko VSD',
           description:
-            'Podľa konkrétnej situácie navrhneme najvhodnejší spôsob pripojenia — podzemným káblom (napr. popod cestu priamo k domu), vzdušným vedením na podpernom bode pri dome, alebo vzdušnou prípojkou uchytenou priamo na konzolu či strešník fasády.',
+            'Vybavíme žiadosť o pripojenie na strane distribučnej spoločnosti (VSD) a zabezpečíme záväzné stanovisko k pripojeniu.',
         },
         {
-          title: 'Uloženie prípojky',
+          title: 'Projekt spôsobu pripojenia',
           description:
-            'Zrealizujeme samotné pripojenie podľa zvoleného spôsobu — výkop a uloženie podzemného kábla, alebo natiahnutie a bezpečné uchytenie vzdušného vedenia.',
+            'Na základe stanoviska navrhneme konkrétne technické riešenie — napríklad vzdušnú prípojku zo stĺpa, závesným káblom na fasádu, alebo zemnú prípojku vedenú popod cestu až k elektromerovému rozvádzaču.',
         },
         {
-          title: 'Osadenie elektromerového rozvádzača',
+          title: 'Realizácia prípojky',
           description:
-            'Nainštalujeme a zapojíme elektromerový rozvádzač (ER) — miesto, kde sa prípojka napája na vašu vnútornú inštaláciu.',
+            'Zrealizujeme samotné pripojenie — od bodu napojenia na verejnú sieť, cez osadenie elektromerového rozvádzača, až po prepojenie s vnútornou inštaláciou domu.',
         },
         {
-          title: 'Odovzdanie a revízia',
+          title: 'Revízna správa a odovzdanie',
           description:
-            'Pripojenie odovzdáme spolu s potrebnou dokumentáciou, pripravené na osadenie elektromera zo strany distribútora.',
+            'Po dokončení zabezpečíme revíznu správu a prípojku odovzdáme do prevádzky, pripravenú na pripojenie elektromera.',
         },
       ],
       coverImage: '/ponuky/nn_pripojky/cover.jpg',

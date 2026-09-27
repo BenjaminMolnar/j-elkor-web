@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import Lightbox from './Lightbox'
 import SectionBadge from './SectionBadge'
 
 interface PhotoGalleryProps {
@@ -20,6 +22,8 @@ const TILE_CLASS = 'aspect-square w-32 object-cover sm:w-40 md:w-48'
 const PLACEHOLDER_TILE_CLASS = 'aspect-square w-32 bg-gray-200 sm:w-40 md:w-48'
 
 function PhotoGallery({ title, images, count = 5 }: PhotoGalleryProps) {
+  const [openIndex, setOpenIndex] = useState<number | null>(null)
+
   return (
     <>
       <SectionBadge>{title}</SectionBadge>
@@ -31,9 +35,18 @@ function PhotoGallery({ title, images, count = 5 }: PhotoGalleryProps) {
                 key={rowIndex}
                 className="flex flex-wrap justify-center gap-4"
               >
-                {row.map((src) => (
-                  <img key={src} src={src} alt="" className={TILE_CLASS} />
-                ))}
+                {row.map((src, i) => {
+                  const globalIndex = rowIndex * MAX_PER_ROW + i
+                  return (
+                    <button
+                      key={src}
+                      type="button"
+                      onClick={() => setOpenIndex(globalIndex)}
+                    >
+                      <img src={src} alt="" className={TILE_CLASS} />
+                    </button>
+                  )
+                })}
               </div>
             ))
           : chunk(Array.from({ length: count }, (_, i) => i), MAX_PER_ROW).map(
@@ -49,6 +62,15 @@ function PhotoGallery({ title, images, count = 5 }: PhotoGalleryProps) {
               ),
             )}
       </div>
+
+      {images && openIndex !== null && (
+        <Lightbox
+          images={images}
+          index={openIndex}
+          onClose={() => setOpenIndex(null)}
+          onNavigate={setOpenIndex}
+        />
+      )}
     </>
   )
 }
