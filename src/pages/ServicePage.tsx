@@ -40,6 +40,7 @@ function ServicePage() {
         title={detail.heroTitle}
         subtitle={detail.heroSubtitle}
         coverImage={detail.coverImage}
+        coverPosition={detail.coverPosition}
       />
 
       {detail.benefits && (

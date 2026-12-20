@@ -7,11 +7,13 @@ function AboutUs() {
       <SectionBadge>O nás</SectionBadge>
 
       <div className="mt-16 flex flex-col items-center gap-12 px-8 md:flex-row md:gap-40 md:px-16">
-        <img
-          src="/general/logo.svg"
-          alt="J-ELKOR"
-          className="h-48 w-48 shrink-0 rounded-full bg-section-alt object-contain p-8 sm:h-64 sm:w-64 sm:p-10 md:h-96 md:w-96 md:p-12"
-        />
+        <div className="h-48 w-48 shrink-0 overflow-hidden rounded-full bg-section-alt sm:h-64 sm:w-64 md:h-96 md:w-96">
+          <img
+            src="/general/o_nas.jpg"
+            alt="J-ELKOR – náš tím pri služobnom aute"
+            className="h-full w-full scale-125 object-cover object-[50%_50%] origin-[50%_75%]"
+          />
+        </div>
 
         <div className="max-w-xl">
           <h2 className="wrap-break-word font-sans text-3xl font-bold text-gray-900">

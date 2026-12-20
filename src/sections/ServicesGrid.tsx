@@ -20,6 +20,7 @@ function ServicesGrid() {
                   src={service.detail.coverImage}
                   alt=""
                   className="h-full w-full object-cover"
+                  style={{ objectPosition: service.detail.coverPosition ?? 'center' }}
                 />
               ) : (
                 <div className="h-full w-full bg-gray-200" />

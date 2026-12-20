@@ -4,9 +4,15 @@ interface ServiceHeroProps {
   title: string
   subtitle: string
   coverImage?: string
+  coverPosition?: string
 }
 
-function ServiceHero({ title, subtitle, coverImage }: ServiceHeroProps) {
+function ServiceHero({
+  title,
+  subtitle,
+  coverImage,
+  coverPosition = 'center',
+}: ServiceHeroProps) {
   return (
     <section className="relative overflow-hidden bg-white px-8 py-16 md:px-16">
       <div className="flex flex-col items-center gap-12 md:flex-row md:justify-between">
@@ -21,6 +27,7 @@ function ServiceHero({ title, subtitle, coverImage }: ServiceHeroProps) {
               src={coverImage}
               alt={title}
               className="mx-auto mt-8 h-48 w-48 shrink-0 rounded-full object-cover sm:h-64 sm:w-64 md:hidden"
+              style={{ objectPosition: coverPosition }}
             />
           ) : (
             <div className="mx-auto mt-8 h-48 w-48 shrink-0 rounded-full bg-gray-200 sm:h-64 sm:w-64 md:hidden" />
@@ -41,7 +48,7 @@ function ServiceHero({ title, subtitle, coverImage }: ServiceHeroProps) {
             ? {
                 backgroundImage: `url('${coverImage}')`,
                 backgroundSize: 'cover',
-                backgroundPosition: 'center',
+                backgroundPosition: coverPosition,
               }
             : undefined
         }

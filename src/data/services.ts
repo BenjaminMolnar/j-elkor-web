@@ -23,6 +23,10 @@ export interface ServiceDetail {
   featureIntro?: string[]
   featureCards?: ServiceFeatureCard[]
   coverImage?: string
+  // Výrez cover fotky v kruhu: 'X Y' v percentách (napr. '50% 30%').
+  // X: 0% = ľavý okraj fotky, 100% = pravý. Y: 0% = vrch, 100% = spodok.
+  // Platí pre kruh v sekcii „Ponúkame vám“ aj pre hero na podstránke.
+  coverPosition?: string
   galleryTitle: string
   galleryImages?: string[]
 }
@@ -82,6 +86,7 @@ export const services: Service[] = [
         },
       ],
       coverImage: '/ponuky/elektroinstalacie/cover.jpg',
+      coverPosition: '55% 20%',
       galleryTitle: 'Galéria elektroinštalácií',
       galleryImages: [
         '/ponuky/elektroinstalacie/cover.jpg',
@@ -93,6 +98,8 @@ export const services: Service[] = [
         '/ponuky/elektroinstalacie/1000019682.jpg',
         '/ponuky/elektroinstalacie/1000019683.jpg',
         '/ponuky/elektroinstalacie/1000019684.jpg',
+        '/ponuky/elektroinstalacie/elektro.jpg',
+        '/ponuky/elektroinstalacie/elektroinsatalacia2_prax.jpg',
       ],
     },
   },
@@ -210,10 +217,13 @@ export const services: Service[] = [
           ],
         },
       ],
-      coverImage: '/ponuky/vratniky/cover.png',
-      // Galéria zatiaľ zámerne bez galleryImages — len cover fotka (v Ponuke
-      // aj v hero). Keď pribudnú fotky realizácií, doplniť galleryImages a
-      // sekcia galérie sa na stránke automaticky znova zobrazí.
+      coverImage: '/ponuky/vratniky/cover.jpg',
+      coverPosition: '55% 20%',
+      galleryImages: [
+        '/ponuky/vratniky/cover.jpg',
+        '/ponuky/vratniky/78b9f2fe-acfa-480b-affd-b38b1e442019.jpg',
+        '/ponuky/vratniky/e5e33bd7-15c3-4473-bcc9-f5fd1ea30895.jpg',
+      ],
       galleryTitle: 'Galéria vrátnikov',
     },
   },
@@ -269,6 +279,7 @@ export const services: Service[] = [
         '/ponuky/vykopove_prace/20260703_170003.jpg',
         '/ponuky/vykopove_prace/20260703_170101.jpg',
         '/ponuky/vykopove_prace/20260711_121459.jpg',
+        '/ponuky/vykopove_prace/sluzobne_auto.jpg',
       ],
     },
   },
@@ -306,6 +317,7 @@ export const services: Service[] = [
         },
       ],
       coverImage: '/ponuky/nn_pripojky/cover.jpg',
+      coverPosition: '55% 30%',
       galleryTitle: 'Galéria NN prípojok',
       galleryImages: [
         '/ponuky/nn_pripojky/cover.jpg',
