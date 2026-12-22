@@ -18,6 +18,8 @@ export interface ServiceFeatureCard {
 export interface ServiceDetail {
   heroTitle: string
   heroSubtitle: string
+  // Text do <meta name="description"> podstránky (pre Google), do ~155 znakov.
+  seoDescription: string
   benefits?: ServiceBenefit[]
   steps?: ServiceStep[]
   featureIntro?: string[]
@@ -45,6 +47,8 @@ export const services: Service[] = [
       heroTitle: 'Elektroinštalačné služby',
       heroSubtitle:
         'Od hrubej montáže po revízie — všetko pod jednou strechou',
+      seoDescription:
+        'Elektroinštalácie od hrubej montáže po revízie — silnoprúd aj slaboprúd bez obmedzenia napätia, montáž rozvádzačov a osvetlenia. Rožňava a okolie.',
       benefits: [
         {
           title: 'Oblasť slaboprúd a silnoprúd',
@@ -109,6 +113,8 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'Montáž bleskozvodov',
       heroSubtitle: 'Od uzemnenia po strechu — komplexná ochrana pred bleskom',
+      seoDescription:
+        'Montáž bleskozvodov od uzemnenia po strechu — výkop, meranie zemného odporu, zberné vedenie aj revízna správa. Rožňava a okolie.',
       steps: [
         {
           title: 'Montáž uzemnenia',
@@ -150,6 +156,8 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'Zabezpečovacie systémy a alarmy',
       heroSubtitle: 'Bezpečnosť, ktorej dôverujeme aj my',
+      seoDescription:
+        'Alarmy Paradox a kamerové systémy Hikvision s ovládaním z mobilu — pre byty, domy aj firmy. Montáž v Rožňave a okolí.',
       featureIntro: [
         'Pri výbere partnerov sme nešli na kompromisy — Paradox a Hikvision patria medzi svetovú špičku vo svojom odbore, a presne preto stoja za každou inštaláciou, ktorú u vás realizujeme.',
       ],
@@ -193,6 +201,8 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'Audio a videovrátniky',
       heroSubtitle: 'Prehľad o návštevách, kedykoľvek a odkiaľkoľvek',
+      seoDescription:
+        'Audio a videovrátniky ABB-Welcome Midi pre rodinné domy, bytové domy aj administratívne budovy. Montáž v Rožňave a okolí.',
       featureIntro: [
         'Vrátniky inštalujeme na systéme ABB-Welcome Midi. Značka ABB vznikla v roku 1988 — dnes ide o globálneho lídra v elektrifikácii a automatizácii, pôsobiaceho vo viac ako 100 krajinách sveta.',
         'Systém Welcome Midi je postavený na jednoduchej dvojžilovej zbernici a vďaka svojej modularite zvládne od jedného rodinného domu až po rozsiahle bytové komplexy s desiatkami vchodov a stovkami účastníkov — bez nutnosti komplikovanej kabeláže.',
@@ -234,6 +244,8 @@ export const services: Service[] = [
       heroTitle: 'Výkopové a zemné práce',
       heroSubtitle:
         'Minibager, preprava aj hydraulická ruka — vlastnou mechanizáciou',
+      seoDescription:
+        'Výkopové a zemné práce vlastným minibagrom, preprava materiálu do 2 ton a hydraulická ruka. Rožňava a okolie.',
       benefits: [
         {
           title: 'Minibager',
@@ -289,6 +301,8 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'NN prípojky',
       heroSubtitle: 'Pripojenie k sieti bez zbytočných starostí',
+      seoDescription:
+        'NN prípojky od žiadosti a stanoviska VSD cez projekt a realizáciu až po revíznu správu a odovzdanie. Rožňava a okolie.',
       steps: [
         {
           title: 'Obhliadka a konzultácia',

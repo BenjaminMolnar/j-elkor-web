@@ -25,9 +25,6 @@ dist-ssr
 *.sw?
 
 
-# Poznamky, dokumenty
-docs/ucebnica.md
-docs/aktualny-stav.md
-docs/design_structure_sluzby.md
-docs/mobile_desing.md
+# Poznamky, dokumenty (cely priecinok docs/)
+docs/
 

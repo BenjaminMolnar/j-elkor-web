@@ -7,10 +7,22 @@ import ServiceFeatures from '../components/ServiceFeatures'
 import ServiceHero from '../components/ServiceHero'
 import ServiceSteps from '../components/ServiceSteps'
 import { services } from '../data/services'
+import { useDocumentMeta } from '../hooks/useDocumentMeta'
 
 function ServicePage() {
   const { slug } = useParams()
   const service = services.find((s) => s.slug === slug)
+
+  // Hook musí byť zavolaný vždy (pred early returnmi nižšie), preto sa
+  // titulok pre neexistujúcu službu rieši tu, nie vo vetve "nenašla sa".
+  useDocumentMeta(
+    service
+      ? {
+          title: `${service.name} — J-Elkor | Rožňava a okolie`,
+          description: service.detail?.seoDescription,
+        }
+      : { title: 'Stránka sa nenašla — J-Elkor' },
+  )
 
   if (!service) {
     return (
