@@ -25,7 +25,7 @@ function ServiceHero({
           {coverImage ? (
             <img
               src={coverImage}
-              alt={title}
+              alt={`${title} – J-ELKOR Rožňava`}
               className="mx-auto mt-8 h-48 w-48 shrink-0 rounded-full object-cover sm:h-64 sm:w-64 md:hidden"
               style={{ objectPosition: coverPosition }}
             />
@@ -41,7 +41,7 @@ function ServiceHero({
 
       <div
         role="img"
-        aria-label={title}
+        aria-label={`${title} – J-ELKOR Rožňava`}
         className="pointer-events-none absolute -right-12 -top-42 hidden h-80 w-80 rounded-full bg-gray-200 md:block lg:h-176 lg:w-176"
         style={
           coverImage

@@ -20,7 +20,7 @@ function Hero() {
 
           <img
             src="/general/spolocna_fotka.jpg"
-            alt="Tím J-ELKOR"
+            alt="Tím J-ELKOR pri služobnom aute s náradím – elektroinštalácie Rožňava"
             className="mx-auto mt-8 h-48 w-48 shrink-0 rounded-full object-cover sm:h-64 sm:w-64 md:hidden"
           />
 
@@ -33,7 +33,7 @@ function Hero() {
 
       <div
         role="img"
-        aria-label="Tím J-ELKOR"
+        aria-label="Tím J-ELKOR pri služobnom aute s náradím – elektroinštalácie Rožňava"
         className="pointer-events-none absolute -right-30 -top-38 hidden h-200 w-195 rounded-full bg-gray-200 md:block"
         style={{
           backgroundImage: "url('/general/spolocna_fotka.jpg')",

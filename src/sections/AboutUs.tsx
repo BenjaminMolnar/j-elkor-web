@@ -10,7 +10,7 @@ function AboutUs() {
         <div className="h-48 w-48 shrink-0 overflow-hidden rounded-full bg-section-alt sm:h-64 sm:w-64 md:h-96 md:w-96">
           <img
             src="/general/o_nas.jpg"
-            alt="J-ELKOR – náš tím pri služobnom aute"
+            alt="Tím J-ELKOR pri služobnom aute – rodinná elektroinštalačná firma z Rožňavy"
             className="h-full w-full scale-125 object-cover object-[50%_50%] origin-[50%_75%]"
           />
         </div>
