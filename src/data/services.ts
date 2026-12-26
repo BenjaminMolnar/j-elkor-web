@@ -46,7 +46,7 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'Elektroinštalačné služby',
       heroSubtitle:
-        'Od hrubej montáže po revízie — všetko pod jednou strechou',
+        'Od hrubej montáže po revízie — všetko pod jednou strechou, v Rožňave a okolí',
       seoDescription:
         'Elektroinštalácie od hrubej montáže po revízie — silnoprúd aj slaboprúd bez obmedzenia napätia, montáž rozvádzačov a osvetlenia. Rožňava a okolie.',
       benefits: [
@@ -112,7 +112,7 @@ export const services: Service[] = [
     name: 'Bleskozvody',
     detail: {
       heroTitle: 'Montáž bleskozvodov',
-      heroSubtitle: 'Od uzemnenia po strechu — komplexná ochrana pred bleskom',
+      heroSubtitle: 'Od uzemnenia po strechu — komplexná ochrana pred bleskom v Rožňave a okolí',
       seoDescription:
         'Montáž bleskozvodov od uzemnenia po strechu — výkop, meranie zemného odporu, zberné vedenie aj revízna správa. Rožňava a okolie.',
       steps: [
@@ -155,7 +155,7 @@ export const services: Service[] = [
     name: 'Zabezpečovacie systémy',
     detail: {
       heroTitle: 'Zabezpečovacie systémy a alarmy',
-      heroSubtitle: 'Bezpečnosť, ktorej dôverujeme aj my',
+      heroSubtitle: 'Bezpečnosť, ktorej dôverujeme aj my — pre domácnosti aj firmy v Rožňave a okolí',
       seoDescription:
         'Alarmy Paradox a kamerové systémy Hikvision s ovládaním z mobilu — pre byty, domy aj firmy. Montáž v Rožňave a okolí.',
       featureIntro: [
@@ -200,7 +200,7 @@ export const services: Service[] = [
     name: 'Vrátniky',
     detail: {
       heroTitle: 'Audio a videovrátniky',
-      heroSubtitle: 'Prehľad o návštevách, kedykoľvek a odkiaľkoľvek',
+      heroSubtitle: 'Prehľad o návštevách, kedykoľvek a odkiaľkoľvek — montáž v Rožňave a okolí',
       seoDescription:
         'Audio a videovrátniky ABB-Welcome Midi pre rodinné domy, bytové domy aj administratívne budovy. Montáž v Rožňave a okolí.',
       featureIntro: [
@@ -243,7 +243,7 @@ export const services: Service[] = [
     detail: {
       heroTitle: 'Výkopové a zemné práce',
       heroSubtitle:
-        'Minibager, preprava aj hydraulická ruka — vlastnou mechanizáciou',
+        'Minibager, preprava aj hydraulická ruka — vlastnou mechanizáciou v Rožňave a okolí',
       seoDescription:
         'Výkopové a zemné práce vlastným minibagrom, preprava materiálu do 2 ton a hydraulická ruka. Rožňava a okolie.',
       benefits: [
@@ -300,7 +300,7 @@ export const services: Service[] = [
     name: 'NN prípojky',
     detail: {
       heroTitle: 'NN prípojky',
-      heroSubtitle: 'Pripojenie k sieti bez zbytočných starostí',
+      heroSubtitle: 'Pripojenie k sieti v Rožňave a okolí bez zbytočných starostí',
       seoDescription:
         'NN prípojky od žiadosti a stanoviska VSD cez projekt a realizáciu až po revíznu správu a odovzdanie. Rožňava a okolie.',
       steps: [
