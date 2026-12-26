@@ -28,3 +28,6 @@ dist-ssr
 # Poznamky, dokumenty (cely priecinok docs/)
 docs/
 
+
+# Cloudflare wrangler (lokalny dev)
+.wrangler/
