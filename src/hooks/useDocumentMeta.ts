@@ -1,13 +1,5 @@
 import { useEffect } from 'react'
-
-export const SITE_URL = 'https://www.j-elkor.sk'
-
-type DocumentMeta = {
-  title: string
-  description?: string
-  /** Cesta stránky, napr. "/" alebo "/sluzby/vratniky". */
-  path?: string
-}
+import { SITE_URL, type PageMeta } from '../data/pageMeta'
 
 /** Nastaví atribút na existujúcom tagu v <head> (z index.html). */
 function setHeadAttr(selector: string, attr: string, value: string) {
@@ -21,7 +13,7 @@ function setHeadAttr(selector: string, attr: string, value: string) {
  * by statické tagy nenahradil, takže by v <head> boli dva canonical
  * (prvý by ukazoval na úvodnú stránku).
  */
-export function useDocumentMeta({ title, description, path }: DocumentMeta) {
+export function useDocumentMeta({ title, description, path }: PageMeta) {
   useEffect(() => {
     document.title = title
     setHeadAttr('meta[property="og:title"]', 'content', title)

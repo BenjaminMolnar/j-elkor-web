@@ -7,6 +7,7 @@ import ServiceFeatures from '../components/ServiceFeatures'
 import ServiceHero from '../components/ServiceHero'
 import ServiceSteps from '../components/ServiceSteps'
 import { services } from '../data/services'
+import { getServiceMeta, NOT_FOUND_META } from '../data/pageMeta'
 import { useDocumentMeta } from '../hooks/useDocumentMeta'
 
 function ServicePage() {
@@ -15,15 +16,7 @@ function ServicePage() {
 
   // Hook musí byť zavolaný vždy (pred early returnmi nižšie), preto sa
   // titulok pre neexistujúcu službu rieši tu, nie vo vetve "nenašla sa".
-  useDocumentMeta(
-    service
-      ? {
-          title: `${service.name} Rožňava | J-ELKOR s.r.o.`,
-          description: service.detail?.seoDescription,
-          path: `/sluzby/${service.slug}`,
-        }
-      : { title: 'Stránka sa nenašla | J-ELKOR s.r.o.' },
-  )
+  useDocumentMeta(getServiceMeta(slug) ?? NOT_FOUND_META)
 
   if (!service) {
     return (

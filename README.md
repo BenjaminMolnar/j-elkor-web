@@ -36,6 +36,6 @@ Webová stránka rodinnej firmy J-ELKOR s.r.o. z Rožňavy, ktorá sa od roku 19
 
 | Príkaz            | Čo robí                                          |
 | ----------------- | ------------------------------------------------ |
-| `npm run build`   | Vytvorí produkčnú verziu stránky do priečinka `dist` |
+| `npm run build`   | Vytvorí produkčnú verziu stránky do priečinka `dist` vrátane predrenderovaného HTML pre každú stránku (`scripts/prerender.mjs`) |
 | `npm run preview` | Spustí lokálny náhľad produkčnej verzie          |
 | `npm run lint`    | Skontroluje kód pomocou ESLint                   |
