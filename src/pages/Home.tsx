@@ -12,9 +12,10 @@ function Home() {
   // Rovnaké texty ako v index.html — pri návrate z podstránky sa titulok
   // a popis vrátia na hodnoty úvodnej stránky.
   useDocumentMeta({
-    title: 'J-Elkor — elektroinštalačné práce | Rožňava a okolie',
+    title: 'J-ELKOR s.r.o. – Elektroinštalácie a bleskozvody Rožňava',
     description:
-      'Elektroinštalácie, bleskozvody, zabezpečovacie systémy, vrátniky, výkopové práce a NN prípojky. Rodinná firma s tridsaťročnou praxou, Rožňava a okolie.',
+      'Rodinná elektroinštalačná firma z Rožňavy s viac ako 30-ročnou praxou. Elektroinštalácie, bleskozvody, zabezpečovacie systémy, vrátniky a NN prípojky.',
+    path: '/',
   })
 
   useEffect(() => {

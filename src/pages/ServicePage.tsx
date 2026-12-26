@@ -18,10 +18,11 @@ function ServicePage() {
   useDocumentMeta(
     service
       ? {
-          title: `${service.name} — J-Elkor | Rožňava a okolie`,
+          title: `${service.name} Rožňava | J-ELKOR s.r.o.`,
           description: service.detail?.seoDescription,
+          path: `/sluzby/${service.slug}`,
         }
-      : { title: 'Stránka sa nenašla — J-Elkor' },
+      : { title: 'Stránka sa nenašla | J-ELKOR s.r.o.' },
   )
 
   if (!service) {
