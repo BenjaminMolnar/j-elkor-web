@@ -2,12 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.j-elkor.sk/</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://www.j-elkor.sk/sluzby/elektroinstalacie</loc></url>
-  <url><loc>https://www.j-elkor.sk/sluzby/bleskozvody</loc></url>
-  <url><loc>https://www.j-elkor.sk/sluzby/zabezpecovacie-systemy</loc></url>
-  <url><loc>https://www.j-elkor.sk/sluzby/vratniky</loc></url>
-  <url><loc>https://www.j-elkor.sk/sluzby/vykopove-prace</loc></url>
-  <url><loc>https://www.j-elkor.sk/sluzby/nn-pripojky</loc></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/elektroinstalacie</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/bleskozvody</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/zabezpecovacie-systemy</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/vratniky</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/vykopove-prace</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://www.j-elkor.sk/sluzby/nn-pripojky</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
