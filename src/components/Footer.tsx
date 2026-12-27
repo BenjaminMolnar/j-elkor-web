@@ -2,6 +2,7 @@ import { navLinks } from '../data/navLinks'
 import AnchorLink from './AnchorLink'
 import CallButton from './CallButton'
 import EmailButton from './EmailButton'
+import SocialLinks from './SocialLinks'
 
 function Footer() {
   return (
@@ -77,8 +78,21 @@ function Footer() {
         <div className="flex shrink-0 flex-col gap-3 justify-self-center md:justify-self-end">
           <CallButton />
           <EmailButton/>
+          <SocialLinks variant="footer" className="mt-2 justify-center" />
         </div>
       </div>
+
+      <p className="mt-10 text-center text-xs text-white/60">
+        Webstránku vytvoril{' '}
+        <a
+          href="https://bmlnr.com"
+          target="_blank"
+          rel="noopener"
+          className="hover:underline"
+        >
+          bmlnr.com
+        </a>
+      </p>
     </footer>
   )
 }

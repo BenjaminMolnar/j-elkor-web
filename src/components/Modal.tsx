@@ -27,13 +27,15 @@ function Modal({ open, onClose, widthClassName = 'max-w-md', children }: ModalPr
 
   if (!open) return null
 
+  // m-auto vycentruje okno, kým sa zmestí; keď je vyššie ako obrazovka
+  // (mobil), overflow-y-auto dovolí posúvať ho a nič sa neoreže.
   return (
     <div
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/50 px-4"
+      className="fixed inset-0 z-[100] flex overflow-y-auto bg-black/50 p-4"
       onClick={onClose}
     >
       <div
-        className={`relative w-full ${widthClassName} rounded-2xl bg-primary p-8 text-white shadow-xl`}
+        className={`relative m-auto w-full ${widthClassName} rounded-2xl bg-primary p-8 text-white shadow-xl`}
         onClick={(event) => event.stopPropagation()}
       >
         <button
