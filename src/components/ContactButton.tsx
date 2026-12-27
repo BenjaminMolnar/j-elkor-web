@@ -31,13 +31,15 @@ function ContactButton({ variant = 'primary', className }: ContactButtonProps) {
             +421 907 991 033
           </a>
 
-          <p className="mt-6 text-sm text-white">Sledujte nás</p>
-          <SocialLinks variant="modal" className="mt-2 justify-center" />
-
-          <p className="mt-6 text-sm text-white">alebo nám napíšte e-mail</p>
+          <p className="mt-4 text-sm text-white">alebo nám napíšte e-mail</p>
         </div>
 
         <ContactForm />
+
+        <div className="mt-8 text-center">
+          <p className="text-sm text-white">Sledujte nás</p>
+          <SocialLinks variant="modal" className="mt-2 justify-center" />
+        </div>
       </Modal>
     </>
   )
